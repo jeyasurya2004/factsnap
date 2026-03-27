@@ -69,7 +69,7 @@ function Footer() {
   return (
     <footer className="border-t border-primary/30 mt-16">
       <div className="max-w-screen-2xl mx-auto px-8 py-8 text-center text-textMuted">
-        <p>All Rights Reserved . Since 2025 🎗️</p>
+        <p>All Rights Reserved . Since 2026 🎗️</p>
       </div>
     </footer>
   )
