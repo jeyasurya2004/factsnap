@@ -59,6 +59,15 @@ def create_app() -> Flask:
                     app.factsnap = FactSnapV()
         return app.factsnap
 
+    @app.get("/")
+    def index():
+        return jsonify({
+            "name": "FactSnap-V Backend API",
+            "status": "running",
+            "version": "1.0",
+            "documentation": "Use the Vercel frontend to interact with this API."
+        })
+
     @app.get("/health")
     def health():
         try:
