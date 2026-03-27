@@ -1,3 +1,11 @@
+---
+title: FactSnap Backend
+emoji: ⚡
+colorFrom: blue
+colorTo: purple
+sdk: docker
+pinned: false
+---
 # FactSnap-V: AI-Powered Audio Analysis Tool
 
 FactSnap-V is a comprehensive AI-powered application that processes spoken content from audio or video files and extracts three key insights:
